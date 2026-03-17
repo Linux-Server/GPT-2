@@ -11,4 +11,6 @@ dependencies = [
     "langchain-openai>=1.1.11",
     "torch>=2.10.0",
     "transformers>=5.3.0",
+    "pdfminer.six==20231228",
+    "rich>=14.3.3",
 ]
