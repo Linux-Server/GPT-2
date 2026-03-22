@@ -14,4 +14,6 @@ dependencies = [
     "pdfminer.six==20231228",
     "rich>=14.3.3",
     "fitz>=0.0.1.dev2",
+    "langchain-chroma>=1.1.0",
+    "litai>=0.0.10",
 ]

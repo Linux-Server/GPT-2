@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "question": "Who is the first character to appear in Harry Potter and the Half-Blood Prince?",
+    "expected_answer": "The Prime Minister of the Muggles. The book opens with him sitting alone in his office at night, reading a memo and waiting for a phone call.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 2,
+    "question": "What disasters does Cornelius Fudge tell the Prime Minister were caused by the wizarding world?",
+    "expected_answer": "The collapse of the Brockdale Bridge, the murders of Amelia Bones and Emmeline Vance, a freak hurricane in the West Country, and the strange behavior of Junior Minister Herbert Chorley.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 3,
+    "question": "How does Cornelius Fudge arrive at the Prime Minister's office?",
+    "expected_answer": "He arrives via the Floo Network, emerging from bright green flames in the fireplace of the Prime Minister's office.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 4,
+    "question": "What did Fudge turn the Prime Minister's teacup into during their first meeting?",
+    "expected_answer": "Fudge turned the Prime Minister's teacup into a gerbil to prove that magic was real.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 5,
+    "question": "Who replaces Cornelius Fudge as Minister of Magic?",
+    "expected_answer": "Rufus Scrimgeour replaces Fudge as Minister of Magic.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 6,
+    "question": "What is the portrait in the Prime Minister's office used for?",
+    "expected_answer": "The small, dirty oil painting of a frog-like man in a silver wig serves as a communication device between the Minister of Magic and the Muggle Prime Minister. It announces when the Minister of Magic wants to visit.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 1 - The Other Minister"
+  },
+  {
+    "id": 7,
+    "question": "Why does Dumbledore visit the Dursleys' house at the start of the book?",
+    "expected_answer": "Dumbledore comes to pick up Harry from Privet Drive. He also discusses Sirius Black's will and asks the Dursleys to allow Harry to return one more time before he turns seventeen to maintain his magical protection.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 8,
+    "question": "At what age do witches and wizards come of age in the wizarding world?",
+    "expected_answer": "Seventeen. Dumbledore explains this to the Dursleys, which surprises Aunt Petunia since Muggle legal adulthood is eighteen.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 9,
+    "question": "What magical protection does Dumbledore explain Harry has at the Dursleys' home?",
+    "expected_answer": "The magic Dumbledore placed fifteen years earlier provides Harry with powerful protection as long as he can call the Dursleys' house 'home.' This protection will cease when Harry turns seventeen.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 10,
+    "question": "What does Dumbledore criticize the Dursleys for?",
+    "expected_answer": "Dumbledore criticizes them for never treating Harry as a son, subjecting him to neglect and cruelty, and says the best that can be said is that Harry escaped the damage they inflicted on Dudley.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 11,
+    "question": "Who is Horace Slughorn and why do Harry and Dumbledore visit him?",
+    "expected_answer": "Horace Slughorn is a former Hogwarts Potions professor whom Dumbledore wants to persuade to come out of retirement and return to teach. They visit him in the village of Budleigh Babberton.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 4 - Horace Slughorn"
+  },
+  {
+    "id": 12,
+    "question": "What is the village called where Dumbledore takes Harry to recruit Slughorn?",
+    "expected_answer": "Budleigh Babberton.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 4 - Horace Slughorn"
+  },
+  {
+    "id": 13,
+    "question": "What does Harry experience during his first Side-Along Apparition with Dumbledore?",
+    "expected_answer": "Harry feels pressed hard from all directions, unable to breathe, with iron bands tightening around his chest, eyeballs forced back, and eardrums pushed deeper. He compares it to being forced through a very tight rubber tube.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 4 - Horace Slughorn"
+  },
+  {
+    "id": 14,
+    "question": "Why does Dumbledore say they cannot Apparate directly into Slughorn's house?",
+    "expected_answer": "Dumbledore says it would be as rude as kicking down the front door. Courtesy requires offering fellow wizards the chance to deny them entry, and most wizarding dwellings are magically protected from unwanted Apparators.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 4 - Horace Slughorn"
+  },
+  {
+    "id": 15,
+    "question": "What does Dumbledore say about Voldemort using Occlumency against Harry?",
+    "expected_answer": "Dumbledore explains that Voldemort has finally realized the dangerous access Harry has to his thoughts and feelings, and is now employing Occlumency against Harry, which is why Harry's scar has stopped hurting.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 4 - Horace Slughorn"
+  },
+  {
+    "id": 16,
+    "question": "What is the 'Slug Club'?",
+    "expected_answer": "The Slug Club is an informal group of students that Professor Slughorn collects around him, consisting of those he considers talented, well-connected, or likely to become famous or influential. He hosts dinners and parties for them.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 7 - The Slug Club"
+  },
+  {
+    "id": 17,
+    "question": "What is wrong with Dumbledore's hand at the beginning of the book?",
+    "expected_answer": "Dumbledore's right hand is blackened and burned-looking, as if severely injured. It turns out this was caused by his attempt to destroy Marvolo Gaunt's ring, which was a Horcrux cursed with powerful dark magic.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 18,
+    "question": "What did Sirius Black leave Harry in his will?",
+    "expected_answer": "Sirius left Harry everything he owned, including number twelve Grimmauld Place and Kreacher the house-elf. Harry also inherited Buckbeak the hippogriff.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 19,
+    "question": "What does Harry decide to do with Kreacher and Buckbeak?",
+    "expected_answer": "Harry sends Kreacher to work in the Hogwarts kitchens and lets Buckbeak (renamed Witherwings for safety) stay with Hagrid.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 20,
+    "question": "Why is Buckbeak renamed 'Witherwings'?",
+    "expected_answer": "To protect him from the Ministry of Magic, which had previously sentenced the hippogriff to death. The new name would prevent the Ministry from recognizing him as the same creature.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 3 - Will and Won't"
+  },
+  {
+    "id": 21,
+    "question": "What is the Half-Blood Prince's copy of Advanced Potion-Making?",
+    "expected_answer": "It is an old, heavily annotated Potions textbook that Harry receives in his sixth year. The margins are filled with corrections, helpful tips, shortcuts, and hand-invented spells written by someone who called themselves 'the Half-Blood Prince,' later revealed to be Severus Snape.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 9 - The Half-Blood Prince"
+  },
+  {
+    "id": 22,
+    "question": "What spell does Harry accidentally use on Ron from the Half-Blood Prince's book?",
+    "expected_answer": "Levicorpus — a nonverbal spell that hoists someone upside down by the ankle. Harry tried it and Ron was dangled in midair, waking everyone in the dormitory. The counter-spell is Liberacorpus.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 23,
+    "question": "What are some of the spells Harry finds in the Half-Blood Prince's book?",
+    "expected_answer": "Levicorpus (dangles target by ankle), Liberacorpus (counter-jinx), Muffliato (fills nearby ears with buzzing for private conversations), a hex that causes toenails to grow fast, a jinx that glues the tongue to the roof of the mouth, and Sectumsempra.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 24,
+    "question": "What is the Muffliato spell and what does it do?",
+    "expected_answer": "Muffliato fills the ears of anyone nearby with an unidentifiable buzzing sound, allowing lengthy private conversations to be held without being overheard. It was invented by the Half-Blood Prince.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 25,
+    "question": "What is Hermione's opinion of the Half-Blood Prince's textbook?",
+    "expected_answer": "Hermione strongly disapproves of it. She maintains a rigidly disapproving expression when Harry uses its spells, argues that the spells aren't Ministry-approved, and believes the Prince was 'a bit dodgy.' She refuses to speak if Harry uses Muffliato nearby.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 26,
+    "question": "What are Horcruxes?",
+    "expected_answer": "Horcruxes are objects in which a Dark wizard has hidden a fragment of their soul by committing murder. As long as a Horcrux exists, the wizard cannot truly die. Voldemort created multiple Horcruxes to achieve immortality.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 27,
+    "question": "What crucial memory does Dumbledore need Harry to obtain from Slughorn?",
+    "expected_answer": "The true, unaltered memory of a conversation between Slughorn and the young Tom Riddle about Horcruxes — specifically, Riddle asking about creating multiple Horcruxes, and the answer of whether it's possible to split the soul into seven pieces.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 17 - A Sluggish Memory"
+  },
+  {
+    "id": 28,
+    "question": "Why is Slughorn reluctant to give Harry the memory about Horcruxes?",
+    "expected_answer": "Slughorn is deeply ashamed that he provided information about Horcruxes to the young Tom Riddle. He feels guilty for potentially enabling Voldemort's rise to power and has tampered with the memory to hide what he actually told Riddle.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 17 - A Sluggish Memory"
+  },
+  {
+    "id": 29,
+    "question": "What is Felix Felicis?",
+    "expected_answer": "Felix Felicis, also known as 'liquid luck,' is a magical potion that makes the drinker lucky for a period of time. Everything they attempt succeeds. Harry wins a small bottle of it from Slughorn in his first Potions class.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 9 - The Half-Blood Prince"
+  },
+  {
+    "id": 30,
+    "question": "How does Harry ultimately obtain the Horcrux memory from Slughorn?",
+    "expected_answer": "Harry drinks Felix Felicis (liquid luck), which guides him to Hagrid's hut instead of directly to Slughorn. There, during Aragog the spider's funeral, Slughorn becomes emotional and drunk, and Harry appeals to his conscience, finally persuading him to hand over the true memory.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  },
+  {
+    "id": 31,
+    "question": "What happens when Harry takes Felix Felicis?",
+    "expected_answer": "Harry feels an exhilarating sense of infinite opportunity and supreme confidence. He instinctively goes to Hagrid's instead of Slughorn's office, trusting the potion's guidance even though Ron and Hermione think he's lost his mind.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  },
+  {
+    "id": 32,
+    "question": "What does Draco Malfoy spend most of his sixth year doing secretly?",
+    "expected_answer": "Malfoy spends most of the year working in the Room of Requirement, attempting to fix a Vanishing Cabinet that would create a passage between Hogwarts and Borgin and Burkes, allowing Death Eaters to enter the school.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 33,
+    "question": "What mission has Voldemort given Draco Malfoy?",
+    "expected_answer": "Voldemort has tasked Draco with killing Albus Dumbledore. This is partly as punishment for Lucius Malfoy's failure at the Department of Mysteries.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 2 - Spinner's End"
+  },
+  {
+    "id": 34,
+    "question": "What is the Unbreakable Vow and who makes one?",
+    "expected_answer": "An Unbreakable Vow is a magical binding promise — breaking it results in death. Snape makes one with Narcissa Malfoy, promising to protect Draco, help him complete his mission, and carry out the deed himself if Draco fails. Bellatrix Lestrange serves as the Bonder.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 2 - Spinner's End"
+  },
+  {
+    "id": 35,
+    "question": "Why does Narcissa Malfoy visit Snape at Spinner's End?",
+    "expected_answer": "She is terrified for her son Draco, who has been given a dangerous mission by Voldemort to kill Dumbledore. She begs Snape to help protect Draco and ultimately asks him to make an Unbreakable Vow to finish the task if Draco cannot.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 2 - Spinner's End"
+  },
+  {
+    "id": 36,
+    "question": "Who accompanies Narcissa Malfoy to Snape's house?",
+    "expected_answer": "Bellatrix Lestrange, her sister. Bellatrix is suspicious of Snape's loyalty and does not trust him, unlike Narcissa.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 2 - Spinner's End"
+  },
+  {
+    "id": 37,
+    "question": "What subject does Snape teach in Harry's sixth year?",
+    "expected_answer": "Defense Against the Dark Arts (DADA). He finally gets the position he had long coveted, while Slughorn takes over Potions.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 8 - Snape Victorious"
+  },
+  {
+    "id": 38,
+    "question": "How does Harry perform in Potions under Slughorn?",
+    "expected_answer": "Harry performs brilliantly, earning top marks and Slughorn's admiration, but only because he follows the Half-Blood Prince's improved instructions and shortcuts written in the margins of his secondhand textbook.",
+    "category": "comprehension",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 9 - The Half-Blood Prince"
+  },
+  {
+    "id": 39,
+    "question": "What happens to Katie Bell on the Hogsmeade trip?",
+    "expected_answer": "Katie Bell touches a cursed opal necklace and is lifted into the air, screaming, before falling unconscious. She is seriously injured and sent to St. Mungo's. Harry suspects Draco Malfoy was behind the attack.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 40,
+    "question": "What is the cursed object that injures Katie Bell?",
+    "expected_answer": "A cursed opal necklace. It was wrapped in a package that Katie was supposed to deliver to someone at Hogwarts. Harry believes Malfoy placed her under the Imperius Curse to carry it.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 12 - Silver and Opals"
+  },
+  {
+    "id": 41,
+    "question": "Who is poisoned by mead intended for Dumbledore?",
+    "expected_answer": "Ron Weasley is poisoned after drinking mead in Slughorn's office on his birthday. The mead had been a gift from Slughorn to Dumbledore that was never delivered. Harry saves Ron by shoving a bezoar down his throat.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 18 - Birthday Surprises"
+  },
+  {
+    "id": 42,
+    "question": "How does Harry save Ron from the poisoned mead?",
+    "expected_answer": "Harry remembers a lesson from the Half-Blood Prince's book that says a bezoar can cure most poisons. He grabs a bezoar from Slughorn's potions kit and forces it into Ron's mouth, saving his life.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 18 - Birthday Surprises"
+  },
+  {
+    "id": 43,
+    "question": "What does Ron say while delirious after being poisoned?",
+    "expected_answer": "Ron mumbles Hermione's name ('Er-my-nee'), which is significant because he was supposed to be dating Lavender Brown at the time. This strains his relationship with Lavender.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 18 - Birthday Surprises"
+  },
+  {
+    "id": 44,
+    "question": "Who is Lavender Brown and what is her relationship to Ron?",
+    "expected_answer": "Lavender Brown is a Gryffindor student who becomes Ron's girlfriend in their sixth year. Their relationship is very public and affectionate, which annoys Hermione greatly. They eventually break up when Ron mumbles Hermione's name while in the hospital.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 14 - Felix Felicis"
+  },
+  {
+    "id": 45,
+    "question": "What private lessons does Dumbledore give Harry throughout the year?",
+    "expected_answer": "Dumbledore gives Harry lessons using his Pensieve to explore memories related to Voldemort's past — his family history, childhood, Hogwarts years, and the creation of Horcruxes — to help Harry understand Voldemort and ultimately defeat him.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 10 - The House of Gaunt"
+  },
+  {
+    "id": 46,
+    "question": "Who are the Gaunts?",
+    "expected_answer": "The Gaunts are Voldemort's maternal family — descendants of Salazar Slytherin. Marvolo Gaunt is Voldemort's grandfather, and Merope Gaunt is his mother. They lived in poverty near the village of Little Hangleton despite their pure-blood heritage.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 10 - The House of Gaunt"
+  },
+  {
+    "id": 47,
+    "question": "Who is Merope Gaunt and what happened to her?",
+    "expected_answer": "Merope Gaunt is Voldemort's mother. She fell in love with a Muggle named Tom Riddle Sr., used a love potion or the Imperius Curse to make him marry her, and when she stopped using it, he left her. She died shortly after giving birth to Tom Riddle Jr. (Voldemort) at an orphanage.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 10 - The House of Gaunt"
+  },
+  {
+    "id": 48,
+    "question": "What two Gaunt family heirlooms are significant to the Horcrux plot?",
+    "expected_answer": "Slytherin's locket and Marvolo Gaunt's ring. Both were turned into Horcruxes by Voldemort. The ring contained the Resurrection Stone.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 10 - The House of Gaunt"
+  },
+  {
+    "id": 49,
+    "question": "What memories does Dumbledore show Harry about Tom Riddle's childhood?",
+    "expected_answer": "Dumbledore shows Harry the memory of his visit to the orphanage where young Tom Riddle grew up, revealing that Riddle could already use magic to hurt other children, steal their things, and control them. He also showed cruelty to animals.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 13 - The Secret Riddle"
+  },
+  {
+    "id": 50,
+    "question": "How many Horcruxes did Voldemort intend to create?",
+    "expected_answer": "Voldemort intended to split his soul into seven pieces — six Horcruxes plus the fragment remaining in his body — because he believed seven to be the most powerfully magical number.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 51,
+    "question": "What are the known or suspected Horcruxes identified in this book?",
+    "expected_answer": "Tom Riddle's diary (destroyed in Chamber of Secrets), Marvolo Gaunt's ring (destroyed by Dumbledore), Slytherin's locket, Hufflepuff's cup, something of Ravenclaw's or Gryffindor's, and Voldemort's snake Nagini. The seventh piece resides in Voldemort himself.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 52,
+    "question": "Where do Dumbledore and Harry go to find a Horcrux near the end of the book?",
+    "expected_answer": "They travel to a cave by the sea that Voldemort visited as a child from the orphanage. Inside the cave, on an island in an underground lake, they find a basin of emerald-green potion hiding what they believe is Slytherin's locket.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 26 - The Cave"
+  },
+  {
+    "id": 53,
+    "question": "What does Dumbledore have to do to retrieve the locket Horcrux from the basin?",
+    "expected_answer": "Dumbledore must drink the emerald-green potion in the basin, which cannot be removed any other way. The potion causes him extreme suffering — pain, hallucinations, and desperate pleas to stop — while Harry is forced to keep feeding it to him.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 26 - The Cave"
+  },
+  {
+    "id": 54,
+    "question": "What does Dumbledore say and do while drinking the potion in the cave?",
+    "expected_answer": "Dumbledore becomes terrified and delirious. He moans that he doesn't want to continue, begs for it to stop, says 'it's all my fault,' pleads 'don't hurt them, hurt me instead,' and screams in agony. Harry has to force him to keep drinking.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 26 - The Cave"
+  },
+  {
+    "id": 55,
+    "question": "What condition does Dumbledore set before taking Harry to the cave?",
+    "expected_answer": "Dumbledore makes Harry swear to follow any command he gives, no matter what. This becomes critical when Dumbledore orders Harry to force him to keep drinking the potion even as he suffers.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 25 - The Seer Overheard"
+  },
+  {
+    "id": 56,
+    "question": "What creatures attack Harry and Dumbledore in the cave?",
+    "expected_answer": "Inferi — reanimated dead bodies that Voldemort placed in the underground lake as guardians. They drag Harry underwater when he touches the water, and Dumbledore drives them back with a ring of fire.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 26 - The Cave"
+  },
+  {
+    "id": 57,
+    "question": "What is revealed about the locket they retrieve from the cave?",
+    "expected_answer": "It is a fake. Inside is a note from someone with the initials R.A.B. who claims to have stolen the real Horcrux and intends to destroy it. The real locket had already been taken.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 28 - Flight of the Prince"
+  },
+  {
+    "id": 58,
+    "question": "Who is R.A.B.?",
+    "expected_answer": "R.A.B. is Regulus Arcturus Black, Sirius Black's younger brother, who was a Death Eater but turned against Voldemort and stole the locket Horcrux, leaving the fake one in its place. This is confirmed in later books.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 28 - Flight of the Prince"
+  },
+  {
+    "id": 59,
+    "question": "How does Dumbledore die?",
+    "expected_answer": "Dumbledore is killed by Snape with the Killing Curse (Avada Kedavra) atop the Astronomy Tower at Hogwarts. Draco Malfoy had disarmed Dumbledore but couldn't bring himself to kill him, so Snape stepped in and did it.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 60,
+    "question": "What happens on the Astronomy Tower before Dumbledore's death?",
+    "expected_answer": "Draco Malfoy corners a weakened Dumbledore and reveals his mission to kill him. Death Eaters arrive via the repaired Vanishing Cabinet. Dumbledore tries to talk Draco out of it, and Draco hesitates. Then Snape arrives and kills Dumbledore.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 61,
+    "question": "Why is Harry unable to act during the confrontation on the Astronomy Tower?",
+    "expected_answer": "Dumbledore had immobilized Harry with a silent spell and hidden him under his Invisibility Cloak before Draco arrived. Harry was forced to watch helplessly as events unfolded. The spell broke when Dumbledore died.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 62,
+    "question": "How do the Death Eaters enter Hogwarts?",
+    "expected_answer": "Through a pair of Vanishing Cabinets — one in Borgin and Burkes and one in the Room of Requirement at Hogwarts. Draco Malfoy spent most of the year repairing the broken Hogwarts cabinet to create a passage.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 63,
+    "question": "What spell does Snape use to kill Dumbledore?",
+    "expected_answer": "Avada Kedavra, the Killing Curse. A jet of green light hits Dumbledore, who is blasted into the air and falls from the Astronomy Tower.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 64,
+    "question": "What does Dumbledore say to Snape just before being killed?",
+    "expected_answer": "Dumbledore says 'Severus... please...' which Harry interprets as begging for his life, but later books reveal Dumbledore was asking Snape to go through with the plan they had agreed upon.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 65,
+    "question": "What happens when Harry chases Snape after Dumbledore's death?",
+    "expected_answer": "Harry pursues Snape across the grounds, trying to curse him. Snape blocks every spell and reveals he is the Half-Blood Prince when Harry attempts to use Sectumsempra. Snape escapes through the Hogwarts gates with Draco.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 28 - Flight of the Prince"
+  },
+  {
+    "id": 66,
+    "question": "What is the Sectumsempra spell?",
+    "expected_answer": "Sectumsempra is a dark curse invented by the Half-Blood Prince (Snape) that slashes the target as though by an invisible sword, causing deep gashes and severe bleeding. Harry uses it on Malfoy in the bathroom, nearly killing him.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 24 - Sectumsempra"
+  },
+  {
+    "id": 67,
+    "question": "What happens when Harry uses Sectumsempra on Draco Malfoy?",
+    "expected_answer": "Deep slashes appear across Malfoy's face and chest, and blood pours everywhere. Malfoy collapses and nearly bleeds to death. Snape arrives and heals Malfoy using a counter-curse, chanting an incantation that sounds like a song.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 24 - Sectumsempra"
+  },
+  {
+    "id": 68,
+    "question": "Where does Harry hide the Half-Blood Prince's book after the Sectumsempra incident?",
+    "expected_answer": "Harry hides it in the Room of Requirement, placing it inside an old cupboard and marking the spot by placing a bust and a tarnished tiara on top of the cabinet to find it again.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 24 - Sectumsempra"
+  },
+  {
+    "id": 69,
+    "question": "Who is revealed to be the Half-Blood Prince?",
+    "expected_answer": "Severus Snape. His mother was a witch named Eileen Prince, and his father was a Muggle named Tobias Snape, making him a 'half-blood Prince.'",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 28 - Flight of the Prince"
+  },
+  {
+    "id": 70,
+    "question": "What role does Tonks play in this book, and what is unusual about her?",
+    "expected_answer": "Nymphadora Tonks appears depressed throughout the book — her Patronus has changed form and her Metamorphmagus abilities are weakened. This is because she is in love with Remus Lupin, who has been rejecting her. They eventually get together.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 29 - The Phoenix Lament"
+  },
+  {
+    "id": 71,
+    "question": "Who is Fenrir Greyback?",
+    "expected_answer": "Fenrir Greyback is a savage werewolf who sides with Voldemort. He is known for deliberately targeting children, including biting Remus Lupin as a child. He participates in the Battle of the Astronomy Tower and attacks Bill Weasley.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 27 - The Lightning-Struck Tower"
+  },
+  {
+    "id": 72,
+    "question": "What happens to Bill Weasley during the Battle of the Astronomy Tower?",
+    "expected_answer": "Bill is attacked and badly scarred by Fenrir Greyback. However, since Greyback was not in his transformed werewolf state at the time, Bill does not become a full werewolf, though he may have some wolfish tendencies.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 29 - The Phoenix Lament"
+  },
+  {
+    "id": 73,
+    "question": "How does Fleur Delacour react to Bill's scarring?",
+    "expected_answer": "Fleur is fiercely loyal and declares that the scars do not change her feelings — she is still going to marry Bill. This earns her the respect of Molly Weasley, who had previously been cold toward her.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 29 - The Phoenix Lament"
+  },
+  {
+    "id": 74,
+    "question": "What Apparition words does Hermione repeat throughout the book?",
+    "expected_answer": "'Destination, determination, deliberation' — the three D's of Apparition taught by the Ministry instructor Wilkie Twycross.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 18 - Birthday Surprises"
+  },
+  {
+    "id": 75,
+    "question": "What happens when Ron takes his Apparition test?",
+    "expected_answer": "Ron fails by a narrow margin — the examiner notices he left half an eyebrow behind during Splinching. Hermione passes her test.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  },
+  {
+    "id": 76,
+    "question": "What is Splinching?",
+    "expected_answer": "Splinching occurs when a witch or wizard fails to Apparate properly and leaves part of their body behind. It can range from minor (leaving behind an eyebrow) to severe and dangerous.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 18 - Birthday Surprises"
+  },
+  {
+    "id": 77,
+    "question": "What romantic relationship develops between Harry and Ginny?",
+    "expected_answer": "Harry develops feelings for Ginny throughout the year and they begin dating after Gryffindor wins the Quidditch Cup. Harry kisses Ginny in the common room after the match. At the end of the book, Harry breaks up with her to protect her from Voldemort.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 24 - Sectumsempra"
+  },
+  {
+    "id": 78,
+    "question": "Why does Harry break up with Ginny at the end of the book?",
+    "expected_answer": "Harry fears that Voldemort could use Ginny against him, as Voldemort has targeted people Harry loves before. He decides to end their relationship to protect her while he goes on his mission to destroy the remaining Horcruxes.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 30 - The White Tomb"
+  },
+  {
+    "id": 79,
+    "question": "What does Harry tell Ron and Hermione about his plans at the end of the book?",
+    "expected_answer": "Harry tells them he won't be returning to Hogwarts next year and will instead hunt for and destroy the remaining Horcruxes, as Dumbledore intended. Ron and Hermione immediately vow to go with him.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 30 - The White Tomb"
+  },
+  {
+    "id": 80,
+    "question": "What is the Quidditch captain situation in Harry's sixth year?",
+    "expected_answer": "Harry is made Gryffindor Quidditch Captain in his sixth year. He holds tryouts and selects the team, which wins the Quidditch Cup.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 11 - Hermione's Helping Hand"
+  },
+  {
+    "id": 81,
+    "question": "Who is Cormac McLaggen and why is he significant?",
+    "expected_answer": "Cormac McLaggen is an arrogant Gryffindor who tries out for Keeper. Hermione secretly Confunds him during tryouts so Ron wins the position. McLaggen later replaces Ron in a match and performs terribly, accidentally hitting Harry with a Bludger.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 11 - Hermione's Helping Hand"
+  },
+  {
+    "id": 82,
+    "question": "How does Harry trick Ron into thinking he drank Felix Felicis before a Quidditch match?",
+    "expected_answer": "Harry pretends to pour Felix Felicis into Ron's pumpkin juice at breakfast. Ron sees this and his confidence soars, leading him to play brilliantly. In reality, Harry never opened the bottle — it was a placebo effect.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 14 - Felix Felicis"
+  },
+  {
+    "id": 83,
+    "question": "What does the prophecy about Harry and Voldemort say?",
+    "expected_answer": "The prophecy states that 'neither can live while the other survives' — meaning Harry and Voldemort are bound by fate, and one must ultimately kill the other. Dumbledore discusses the significance of this with Harry.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 84,
+    "question": "What is Dumbledore's funeral like?",
+    "expected_answer": "Dumbledore is buried in a white marble tomb on the Hogwarts grounds by the lake. Hundreds attend, including merpeople, centaurs, the Order of the Phoenix, Ministry officials, and students. It is a solemn ceremony.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 30 - The White Tomb"
+  },
+  {
+    "id": 85,
+    "question": "What does Rufus Scrimgeour want from Harry?",
+    "expected_answer": "Scrimgeour wants Harry to be seen visiting the Ministry and appearing to support them — essentially to be the Ministry's poster boy. Harry refuses, saying the Ministry is not doing enough and is imprisoning innocent people like Stan Shunpike.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 16 - A Very Frosty Christmas"
+  },
+  {
+    "id": 86,
+    "question": "What is the Room of Requirement used for in this book?",
+    "expected_answer": "Draco Malfoy uses it to repair the Vanishing Cabinet that allows Death Eaters to enter Hogwarts. Harry uses the Marauder's Map to track Malfoy disappearing there and also hides the Half-Blood Prince's book inside it.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 24 - Sectumsempra"
+  },
+  {
+    "id": 87,
+    "question": "Why can't Harry find Malfoy on the Marauder's Map when he's in the Room of Requirement?",
+    "expected_answer": "The Room of Requirement is Unplottable — it doesn't appear on the Marauder's Map. So whenever Malfoy is inside it, he completely vanishes from the map.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 21 - The Unknowable Room"
+  },
+  {
+    "id": 88,
+    "question": "What does Harry use to spy on Malfoy?",
+    "expected_answer": "Harry uses the Marauder's Map obsessively to track Malfoy's movements. He also tasks Dobby and Kreacher with following Malfoy, and they report that Malfoy is regularly visiting the Room of Requirement.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 19 - Elf Tails"
+  },
+  {
+    "id": 89,
+    "question": "What is Aragog and what happens to him?",
+    "expected_answer": "Aragog is the giant Acromantula (spider) that Hagrid raised. He dies of old age in this book. Hagrid holds a funeral for him, which Harry attends under the influence of Felix Felicis, leading to the encounter with Slughorn that yields the Horcrux memory.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  },
+  {
+    "id": 90,
+    "question": "What are the Inferi?",
+    "expected_answer": "Inferi are reanimated dead bodies, essentially dark magic zombies. They are corpses enchanted by a Dark wizard to do their bidding. Voldemort placed them in the underground lake in the cave to guard his Horcrux.",
+    "category": "factual_recall",
+    "difficulty": "easy",
+    "relevant_chapter": "Chapter 26 - The Cave"
+  },
+  {
+    "id": 91,
+    "question": "What does Dumbledore tell Harry about the power of love?",
+    "expected_answer": "Dumbledore explains that Harry's ability to love is his greatest power against Voldemort. Voldemort cannot understand love, and Harry's capacity for it — particularly his love for Sirius and others — is something Voldemort would view as a weakness but is actually Harry's greatest strength.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 92,
+    "question": "What does Harry learn about Tom Riddle's time at Hogwarts through the Pensieve memories?",
+    "expected_answer": "Harry learns that Riddle was a charming, talented student who manipulated teachers (especially Slughorn), collected followers, was obsessed with his heritage, asked about Horcruxes, and committed his first murders (his Muggle father and grandparents) while still a student.",
+    "category": "comprehension",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 17 - A Sluggish Memory"
+  },
+  {
+    "id": 93,
+    "question": "What did Tom Riddle steal from Hepzibah Smith?",
+    "expected_answer": "Tom Riddle stole Slytherin's locket and Hufflepuff's cup from Hepzibah Smith, an elderly collector of magical artifacts. He murdered her and modified her house-elf Hokey's memory to make it look like Hokey had accidentally poisoned her mistress.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 20 - Lord Voldemort's Request"
+  },
+  {
+    "id": 94,
+    "question": "What job did Tom Riddle apply for at Hogwarts after leaving school?",
+    "expected_answer": "Riddle applied for the Defense Against the Dark Arts teaching position twice — once from Dumbledore's predecessor Armando Dippet (who rejected him for being too young) and once from Dumbledore himself, who also refused him. After Dumbledore's refusal, the DADA position was reportedly cursed.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 20 - Lord Voldemort's Request"
+  },
+  {
+    "id": 95,
+    "question": "What security measures are in place at Hogwarts during the sixth year?",
+    "expected_answer": "Security is heightened with Aurors stationed at the school, owls being checked, students searched with Secrecy Sensors by Filch in the entrance hall, and various protective enchantments. Despite all this, Malfoy manages to circumvent them via the Vanishing Cabinet.",
+    "category": "factual_recall",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 8 - Snape Victorious"
+  },
+  {
+    "id": 96,
+    "question": "What does Harry observe about Malfoy's physical appearance throughout the year?",
+    "expected_answer": "Harry notices that Malfoy looks increasingly unwell — thinner, paler, with a grayish tinge to his skin. He looks like Tonks, who is also depressed. Malfoy loses his usual swagger and smugness as the pressure of his mission mounts.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 15 - The Unbreakable Vow"
+  },
+  {
+    "id": 97,
+    "question": "Who are Crabbe and Goyle disguised as when guarding the Room of Requirement?",
+    "expected_answer": "Crabbe and Goyle use Polyjuice Potion to disguise themselves as young girls while standing guard outside the Room of Requirement for Malfoy. Harry discovers this through the Marauder's Map.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 21 - The Unknowable Room"
+  },
+  {
+    "id": 98,
+    "question": "What is the significance of the number seven in relation to Horcruxes?",
+    "expected_answer": "Voldemort chose to split his soul into seven pieces because seven is considered the most magically powerful number. This means six Horcruxes plus the soul fragment in his own body.",
+    "category": "comprehension",
+    "difficulty": "medium",
+    "relevant_chapter": "Chapter 23 - Horcruxes"
+  },
+  {
+    "id": 99,
+    "question": "What Elixir does Harry brew in Potions using the Half-Blood Prince's notes that impresses Slughorn?",
+    "expected_answer": "Harry brews an Elixir to Induce Euphoria, adding a sprig of peppermint as the Prince's notes suggest to counteract side effects of excessive singing and nose-tweaking. Slughorn is extremely impressed and credits it to Harry's mother's talent.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  },
+  {
+    "id": 100,
+    "question": "What is the Montgomery sisters' tragedy, and who is responsible?",
+    "expected_answer": "The Montgomery sisters' five-year-old brother was attacked and killed by a werewolf, reportedly Fenrir Greyback. The attack happened because their mother refused to help the Death Eaters. The boy died at St. Mungo's Hospital.",
+    "category": "factual_recall",
+    "difficulty": "hard",
+    "relevant_chapter": "Chapter 22 - After the Burial"
+  }
+]
